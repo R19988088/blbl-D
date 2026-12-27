@@ -2695,7 +2695,7 @@ class SettingsInteractionHandler(
             context = activity,
             title = "空降助手服务器地址",
             initial = prefs.playerAutoSkipServerBaseUrl,
-            hint = "例如 https://bsbsb.top",
+            hint = "例如 https://bsb-mesh01.mumudada.xyz",
             inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_VARIATION_URI,
             minLines = 1,
             positiveText = "保存",

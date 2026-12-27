@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 0.1.139
+
+1. 空降助手默认服务器地址改为 `https://bsb-mesh01.mumudada.xyz`
+
 ## 0.1.138
 
 1. 自动检查更新改为读取本仓库的 GitHub Releases 列表，只认正式版：跳过草稿、跳过 prerelease、跳过 tag 带后缀（如 `-beta1`）的版本，并跳过没有可安装 APK 的 release

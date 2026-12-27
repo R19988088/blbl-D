@@ -7,9 +7,9 @@ import org.junit.Test
 class AppPrefsTest {
     @Test
     fun normalizePlayerAutoSkipServerBaseUrl_should_trim_and_remove_trailing_slash() {
-        val normalized = AppPrefs.normalizePlayerAutoSkipServerBaseUrl("  https://bsbsb.top/  ")
+        val normalized = AppPrefs.normalizePlayerAutoSkipServerBaseUrl("  https://bsb-mesh01.mumudada.xyz/  ")
 
-        assertEquals("https://bsbsb.top", normalized)
+        assertEquals("https://bsb-mesh01.mumudada.xyz", normalized)
     }
 
     @Test
